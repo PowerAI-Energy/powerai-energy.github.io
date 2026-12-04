@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:43:11.965058+00:00",
+  "generatedAt": "2026-12-04T19:07:37.176250+00:00",
   "xm": {
     "available": true,
     "indicators": [
@@ -147,7 +147,7 @@
         "id": "AporEner",
         "name": "Aportes  Energía por Sistema",
         "unit": "kWh",
-        "value": 16565079.12,
+        "value": 109322432.9,
         "date": "2026-12-03",
         "period": "Diario",
         "entity": "Sistema",
@@ -157,7 +157,7 @@
         "id": "VoluUtilDiarEner",
         "name": "Volumen Útil diario Energía por Sistema",
         "unit": "kWh",
-        "value": 1472587000.0,
+        "value": 12727606500.0,
         "date": "2026-12-03",
         "period": "Diario",
         "entity": "Sistema",
@@ -207,7 +207,7 @@
         "id": "VolTurbMasa",
         "name": "Volumen Turbinado por Sistema",
         "unit": "m3",
-        "value": 30143880.0,
+        "value": 189958920.0,
         "date": "2026-12-03",
         "period": "Diario",
         "entity": "Sistema",
@@ -217,7 +217,7 @@
         "id": "PorcVoluUtilDiar",
         "name": "Volumen Útil  diario % por Sistema",
         "unit": "%",
-        "value": 0.08515,
+        "value": 0.73598,
         "date": "2026-12-03",
         "period": "Diario",
         "entity": "Sistema",
@@ -227,7 +227,7 @@
         "id": "PorcApor",
         "name": "Aportes % por Sistema",
         "unit": "%",
-        "value": 0.08365,
+        "value": 0.55202,
         "date": "2026-12-03",
         "period": "Diario",
         "entity": "Sistema",
@@ -1022,7 +1022,7 @@
     },
     "scope": "Indicadores técnicos agregados del Sistema disponibles en la API pública; no incluye todo el histórico ni todas las desagregaciones.",
     "source": "https://sinergox.xm.com.co/",
-    "lastSuccessAt": "2026-12-04T09:43:11.965058+00:00",
+    "lastSuccessAt": "2026-12-04T19:07:37.176250+00:00",
     "status": "ok"
   },
   "oil": {
@@ -1053,7 +1053,7 @@
     "source": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
     "trmSource": "https://www.datos.gov.co/resource/32sa-8pi3.json",
     "note": "Precios spot de referencia EIA, consultados en FRED o EIA, convertidos con TRM. No son cotizaciones de venta local ni datos en tiempo real.",
-    "lastSuccessAt": "2026-12-04T09:43:11.965058+00:00",
+    "lastSuccessAt": "2026-12-04T19:07:37.176250+00:00",
     "status": "ok"
   }
 }
