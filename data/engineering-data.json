@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:03:57.329093+00:00",
+  "generatedAt": "2026-12-08T13:16:52.395509+00:00",
   "xm": {
     "available": true,
     "indicators": [
@@ -7,8 +7,8 @@
         "id": "DemaReal",
         "name": "Demanda Real por Sistema",
         "unit": "kWh",
-        "value": 1904064.47,
-        "date": "2026-12-04",
+        "value": 2220062.57,
+        "date": "2026-12-05",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -17,8 +17,8 @@
         "id": "DemaCome",
         "name": "Demanda Comercial por Sistema",
         "unit": "kWh",
-        "value": 1904064.47,
-        "date": "2026-12-04",
+        "value": 2220062.57,
+        "date": "2026-12-05",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -27,8 +27,8 @@
         "id": "Gene",
         "name": "Generación por Sistema",
         "unit": "kWh",
-        "value": 10523361.16,
-        "date": "2026-12-04",
+        "value": 9934398.62,
+        "date": "2026-12-05",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -37,8 +37,8 @@
         "id": "GeneIdea",
         "name": "Generación Ideal por Sistema",
         "unit": "kWh",
-        "value": 10523361.16,
-        "date": "2026-12-04",
+        "value": 9934398.62,
+        "date": "2026-12-05",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -47,8 +47,8 @@
         "id": "factorEmisionCO2e",
         "name": "Emisiones de CO2 Eq/kWh por Sistema",
         "unit": "gCO2e/kWh",
-        "value": 280.63212,
-        "date": "2026-12-04",
+        "value": 308.03603,
+        "date": "2026-12-05",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -57,9 +57,9 @@
         "id": "ImpoEner",
         "name": "Importaciones Energía por Sistema",
         "unit": "kWh",
-        "value": 754.94,
-        "date": "2026-12-04",
-        "period": "20:00–21:00 (Colombia)",
+        "value": 1573.72,
+        "date": "2026-12-05",
+        "period": "16:00–17:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
       },
@@ -67,8 +67,8 @@
         "id": "PerdidasEner",
         "name": "Perdidas de Energía por Sistema",
         "unit": "kWh",
-        "value": 163796.36,
-        "date": "2026-12-02",
+        "value": 172980.17,
+        "date": "2026-12-03",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -77,8 +77,8 @@
         "id": "ExpoEner",
         "name": "Exportaciones Energía por Sistema",
         "unit": "kWh",
-        "value": 393.31,
-        "date": "2026-12-04",
+        "value": 767.99,
+        "date": "2026-12-05",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -87,8 +87,8 @@
         "id": "DemaComeReg",
         "name": "Demanda Comercial Mercado Regulado por Sistema",
         "unit": "kWh",
-        "value": 1819232.18,
-        "date": "2026-12-04",
+        "value": 2131396.87,
+        "date": "2026-12-05",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -97,8 +97,8 @@
         "id": "DemaComeNoReg",
         "name": "Demanda Comercial Mercado No Regulado por Sistema",
         "unit": "kWh",
-        "value": 30073.61,
-        "date": "2026-12-04",
+        "value": 27724.99,
+        "date": "2026-12-05",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -107,8 +107,8 @@
         "id": "DemaRealReg",
         "name": "Demanda Real Regulada Sistema",
         "unit": "kWh",
-        "value": 1819232.18,
-        "date": "2026-12-04",
+        "value": 2131396.87,
+        "date": "2026-12-05",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -117,8 +117,8 @@
         "id": "DemaRealNoReg",
         "name": "Demanda Real No Regulada Sistema",
         "unit": "kWh",
-        "value": 30073.61,
-        "date": "2026-12-04",
+        "value": 27724.99,
+        "date": "2026-12-05",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -127,8 +127,8 @@
         "id": "PerdidasEnerReg",
         "name": "Perdidas de Energía Regulada Sistema",
         "unit": "kWh",
-        "value": 112247.62,
-        "date": "2026-12-02",
+        "value": 119213.34,
+        "date": "2026-12-03",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -137,8 +137,8 @@
         "id": "PerdidasEnerNoReg",
         "name": "Perdidas de Energía No Regulada Sistema",
         "unit": "kWh",
-        "value": 51544.85,
-        "date": "2026-12-02",
+        "value": 53759.68,
+        "date": "2026-12-03",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -147,8 +147,8 @@
         "id": "AporEner",
         "name": "Aportes  Energía por Sistema",
         "unit": "kWh",
-        "value": 148849943.73,
-        "date": "2026-12-06",
+        "value": 185690006.02,
+        "date": "2026-12-07",
         "period": "Diario",
         "entity": "Sistema",
         "code": "Sistema"
@@ -157,8 +157,8 @@
         "id": "VoluUtilDiarEner",
         "name": "Volumen Útil diario Energía por Sistema",
         "unit": "kWh",
-        "value": 12740027300.0,
-        "date": "2026-12-06",
+        "value": 12897538000.0,
+        "date": "2026-12-07",
         "period": "Diario",
         "entity": "Sistema",
         "code": "Sistema"
@@ -167,8 +167,8 @@
         "id": "DemaSIN",
         "name": "Demanda Energia SIN por Sistema",
         "unit": "kWh",
-        "value": 369200.0,
-        "date": "2026-12-05",
+        "value": 213670.0,
+        "date": "2026-12-06",
         "period": "Diario",
         "entity": "Sistema",
         "code": "Sistema"
@@ -178,7 +178,7 @@
         "name": "Aportes Media Histórica Energía por Sistema",
         "unit": "kWh",
         "value": 198040000.0,
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "period": "Diario",
         "entity": "Sistema",
         "code": "Sistema"
@@ -188,7 +188,7 @@
         "name": "Capacidad Útil Energía por Sistema",
         "unit": "kWh",
         "value": 17293466688.0,
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "period": "Diario",
         "entity": "Sistema",
         "code": "Sistema"
@@ -197,8 +197,8 @@
         "id": "VertEner",
         "name": "Vertimientos Energía por Sistema",
         "unit": "kWh",
-        "value": 487450.11,
-        "date": "2026-11-14",
+        "value": 16364376.0,
+        "date": "2026-12-07",
         "period": "Diario",
         "entity": "Sistema",
         "code": "Sistema"
@@ -207,8 +207,8 @@
         "id": "VolTurbMasa",
         "name": "Volumen Turbinado por Sistema",
         "unit": "m3",
-        "value": 188048700.0,
-        "date": "2026-12-06",
+        "value": 166300700.0,
+        "date": "2026-12-07",
         "period": "Diario",
         "entity": "Sistema",
         "code": "Sistema"
@@ -217,8 +217,8 @@
         "id": "PorcVoluUtilDiar",
         "name": "Volumen Útil  diario % por Sistema",
         "unit": "%",
-        "value": 0.7367,
-        "date": "2026-12-06",
+        "value": 0.7458,
+        "date": "2026-12-07",
         "period": "Diario",
         "entity": "Sistema",
         "code": "Sistema"
@@ -227,8 +227,8 @@
         "id": "PorcApor",
         "name": "Aportes % por Sistema",
         "unit": "%",
-        "value": 0.75162,
-        "date": "2026-12-06",
+        "value": 0.93764,
+        "date": "2026-12-07",
         "period": "Diario",
         "entity": "Sistema",
         "code": "Sistema"
@@ -990,44 +990,39 @@
     ],
     "matrix": {
       "available": true,
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "period": "23:00–24:00 (Colombia)",
-      "totalKWh": 10523361.16,
-      "resourceCount": 162,
+      "totalKWh": 9934398.620000003,
+      "resourceCount": 164,
       "shares": [
         {
           "name": "Hidráulica",
-          "value": 58.05121089277525,
+          "value": 53.71944618022585,
           "unit": "%"
         },
         {
           "name": "Térmica",
-          "value": 40.57366068770369,
-          "unit": "%"
-        },
-        {
-          "name": "Solar",
-          "value": 3.3259335556245416e-06,
+          "value": 44.95038814941372,
           "unit": "%"
         },
         {
           "name": "Eólica",
-          "value": 0.32520911788225654,
+          "value": 0.28376825893865726,
           "unit": "%"
         },
         {
           "name": "Biomasa",
-          "value": 1.0499159757052374,
+          "value": 1.0463974114217693,
           "unit": "%"
         }
       ],
       "scope": "Participación en la generación eléctrica reportada por recursos del SIN para una misma hora; no incluye la matriz energética de transporte o combustibles.",
-      "systemKWh": 10523361.16,
+      "systemKWh": 9934398.62,
       "coverageNote": "Participación calculada sobre los recursos reportados."
     },
     "scope": "Indicadores técnicos agregados del Sistema disponibles en la API pública; no incluye todo el histórico ni todas las desagregaciones.",
     "source": "https://sinergox.xm.com.co/",
-    "lastSuccessAt": "2026-12-08T02:03:57.329093+00:00",
+    "lastSuccessAt": "2026-12-08T13:16:52.395509+00:00",
     "status": "ok"
   },
   "oil": {
@@ -1038,27 +1033,27 @@
         "usd": 98.28,
         "date": "2026-12-01",
         "source": "EIA",
-        "cop": 346252.23,
+        "cop": 343048.31,
         "unit": "COP/barril",
-        "trm": 3523.12,
-        "trmDate": "2026-12-05"
+        "trm": 3490.52,
+        "trmDate": "2026-12-08"
       },
       {
         "name": "WTI",
         "usd": 86.72,
         "date": "2026-12-01",
         "source": "EIA",
-        "cop": 305524.97,
+        "cop": 302697.89,
         "unit": "COP/barril",
-        "trm": 3523.12,
-        "trmDate": "2026-12-05"
+        "trm": 3490.52,
+        "trmDate": "2026-12-08"
       }
     ],
     "unavailable": [],
     "source": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
     "trmSource": "https://www.datos.gov.co/resource/32sa-8pi3.json",
     "note": "Precios spot de referencia EIA, consultados en FRED o EIA, convertidos con TRM. No son cotizaciones de venta local ni datos en tiempo real.",
-    "lastSuccessAt": "2026-12-08T02:03:57.329093+00:00",
+    "lastSuccessAt": "2026-12-08T13:16:52.395509+00:00",
     "status": "ok"
   }
 }
