@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:29:23.890323+00:00",
+  "generatedAt": "2026-12-10T03:08:17.232386+00:00",
   "xm": {
     "available": true,
     "indicators": [
@@ -67,8 +67,8 @@
         "id": "PerdidasEner",
         "name": "Perdidas de Energía por Sistema",
         "unit": "kWh",
-        "value": 172980.17,
-        "date": "2026-12-03",
+        "value": 173514.59,
+        "date": "2026-12-04",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -147,7 +147,7 @@
         "id": "AporEner",
         "name": "Aportes  Energía por Sistema",
         "unit": "kWh",
-        "value": 32961421.89,
+        "value": 157845795.49,
         "date": "2026-12-08",
         "period": "Diario",
         "entity": "Sistema",
@@ -157,7 +157,7 @@
         "id": "VoluUtilDiarEner",
         "name": "Volumen Útil diario Energía por Sistema",
         "unit": "kWh",
-        "value": 720460100.0,
+        "value": 12923507900.0,
         "date": "2026-12-08",
         "period": "Diario",
         "entity": "Sistema",
@@ -197,8 +197,8 @@
         "id": "VertEner",
         "name": "Vertimientos Energía por Sistema",
         "unit": "kWh",
-        "value": 16364376.0,
-        "date": "2026-12-07",
+        "value": 21919978.08,
+        "date": "2026-12-08",
         "period": "Diario",
         "entity": "Sistema",
         "code": "Sistema"
@@ -207,7 +207,7 @@
         "id": "VolTurbMasa",
         "name": "Volumen Turbinado por Sistema",
         "unit": "m3",
-        "value": 33398930.0,
+        "value": 160925320.0,
         "date": "2026-12-08",
         "period": "Diario",
         "entity": "Sistema",
@@ -217,7 +217,7 @@
         "id": "PorcVoluUtilDiar",
         "name": "Volumen Útil  diario % por Sistema",
         "unit": "%",
-        "value": 0.04166,
+        "value": 0.74731,
         "date": "2026-12-08",
         "period": "Diario",
         "entity": "Sistema",
@@ -227,7 +227,7 @@
         "id": "PorcApor",
         "name": "Aportes % por Sistema",
         "unit": "%",
-        "value": 0.16644,
+        "value": 0.79704,
         "date": "2026-12-08",
         "period": "Diario",
         "entity": "Sistema",
@@ -989,12 +989,40 @@
       }
     ],
     "matrix": {
-      "available": false,
-      "diagnosis": "ValueError"
+      "available": true,
+      "date": "2026-12-06",
+      "period": "23:00–24:00 (Colombia)",
+      "totalKWh": 9869967.640000002,
+      "resourceCount": 166,
+      "shares": [
+        {
+          "name": "Hidráulica",
+          "value": 53.708937996072294,
+          "unit": "%"
+        },
+        {
+          "name": "Térmica",
+          "value": 44.96347862392789,
+          "unit": "%"
+        },
+        {
+          "name": "Eólica",
+          "value": 0.24909737191397716,
+          "unit": "%"
+        },
+        {
+          "name": "Biomasa",
+          "value": 1.0784860080858376,
+          "unit": "%"
+        }
+      ],
+      "scope": "Participación en la generación eléctrica reportada por recursos del SIN para una misma hora; no incluye la matriz energética de transporte o combustibles.",
+      "systemKWh": 9869967.64,
+      "coverageNote": "Participación calculada sobre los recursos reportados."
     },
     "scope": "Indicadores técnicos agregados del Sistema disponibles en la API pública; no incluye todo el histórico ni todas las desagregaciones.",
     "source": "https://sinergox.xm.com.co/",
-    "lastSuccessAt": "2026-12-09T11:29:23.890323+00:00",
+    "lastSuccessAt": "2026-12-10T03:08:17.232386+00:00",
     "status": "ok"
   },
   "oil": {
@@ -1002,20 +1030,20 @@
     "indicators": [
       {
         "name": "Brent",
-        "usd": 98.28,
-        "date": "2026-12-01",
+        "usd": 101.36,
+        "date": "2026-12-08",
         "source": "EIA",
-        "cop": 343048.31,
+        "cop": 353799.11,
         "unit": "COP/barril",
         "trm": 3490.52,
         "trmDate": "2026-12-08"
       },
       {
         "name": "WTI",
-        "usd": 86.72,
-        "date": "2026-12-01",
+        "usd": 84.21,
+        "date": "2026-12-08",
         "source": "EIA",
-        "cop": 302697.89,
+        "cop": 293936.69,
         "unit": "COP/barril",
         "trm": 3490.52,
         "trmDate": "2026-12-08"
@@ -1025,7 +1053,7 @@
     "source": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
     "trmSource": "https://www.datos.gov.co/resource/32sa-8pi3.json",
     "note": "Precios spot de referencia EIA, consultados en FRED o EIA, convertidos con TRM. No son cotizaciones de venta local ni datos en tiempo real.",
-    "lastSuccessAt": "2026-12-09T11:29:23.890323+00:00",
+    "lastSuccessAt": "2026-12-10T03:08:17.232386+00:00",
     "status": "ok"
   }
 }
