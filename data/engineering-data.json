@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:41:51.945692+00:00",
+  "generatedAt": "2026-12-16T06:34:54.594737+00:00",
   "xm": {
     "available": true,
     "indicators": [
@@ -119,16 +119,6 @@
         "unit": "kWh",
         "value": 59195.08,
         "date": "2026-12-12",
-        "period": "23:00–24:00 (Colombia)",
-        "entity": "Sistema",
-        "code": "Sistema"
-      },
-      {
-        "id": "PerdidasEnerReg",
-        "name": "Perdidas de Energía Regulada Sistema",
-        "unit": "kWh",
-        "value": 126981.86,
-        "date": "2026-12-10",
         "period": "23:00–24:00 (Colombia)",
         "entity": "Sistema",
         "code": "Sistema"
@@ -990,6 +980,12 @@
     ],
     "unavailable": [
       {
+        "id": "PerdidasEnerReg",
+        "name": "Perdidas de Energía Regulada Sistema",
+        "errorType": "URLError",
+        "httpStatus": null
+      },
+      {
         "id": "CapaUtilDiarMasa",
         "name": "Capacidad Útil Volumen por Sistema"
       }
@@ -1028,7 +1024,7 @@
     },
     "scope": "Indicadores técnicos agregados del Sistema disponibles en la API pública; no incluye todo el histórico ni todas las desagregaciones.",
     "source": "https://sinergox.xm.com.co/",
-    "lastSuccessAt": "2026-12-15T12:41:51.945692+00:00",
+    "lastSuccessAt": "2026-12-16T06:34:54.594737+00:00",
     "status": "ok"
   },
   "oil": {
@@ -1039,27 +1035,27 @@
         "usd": 101.36,
         "date": "2026-12-08",
         "source": "EIA",
-        "cop": 355013.4,
+        "cop": 355285.04,
         "unit": "COP/barril",
-        "trm": 3502.5,
-        "trmDate": "2026-12-15"
+        "trm": 3505.18,
+        "trmDate": "2026-12-16"
       },
       {
         "name": "WTI",
         "usd": 84.21,
         "date": "2026-12-08",
         "source": "EIA",
-        "cop": 294945.52,
+        "cop": 295171.21,
         "unit": "COP/barril",
-        "trm": 3502.5,
-        "trmDate": "2026-12-15"
+        "trm": 3505.18,
+        "trmDate": "2026-12-16"
       }
     ],
     "unavailable": [],
     "source": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
     "trmSource": "https://www.datos.gov.co/resource/32sa-8pi3.json",
     "note": "Precios spot de referencia EIA, consultados en FRED o EIA, convertidos con TRM. No son cotizaciones de venta local ni datos en tiempo real.",
-    "lastSuccessAt": "2026-12-15T12:41:51.945692+00:00",
+    "lastSuccessAt": "2026-12-16T06:34:54.594737+00:00",
     "status": "ok"
   }
 }
