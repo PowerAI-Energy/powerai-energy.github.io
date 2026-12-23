@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:21:47.874861+00:00",
+  "generatedAt": "2026-12-23T22:59:48.587681+00:00",
   "xm": {
     "available": true,
     "indicators": [
@@ -1028,7 +1028,7 @@
     },
     "scope": "Indicadores técnicos agregados del Sistema disponibles en la API pública; no incluye todo el histórico ni todas las desagregaciones.",
     "source": "https://sinergox.xm.com.co/",
-    "lastSuccessAt": "2026-12-23T17:21:47.874861+00:00",
+    "lastSuccessAt": "2026-12-23T22:59:48.587681+00:00",
     "status": "ok"
   },
   "oil": {
@@ -1036,20 +1036,20 @@
     "indicators": [
       {
         "name": "Brent",
-        "usd": 83.33,
-        "date": "2026-12-15",
+        "usd": 93.05,
+        "date": "2026-12-22",
         "source": "EIA",
-        "cop": 289380.09,
+        "cop": 323134.73,
         "unit": "COP/barril",
         "trm": 3472.7,
         "trmDate": "2026-12-23"
       },
       {
         "name": "WTI",
-        "usd": 77.73,
-        "date": "2026-12-15",
+        "usd": 86.64,
+        "date": "2026-12-22",
         "source": "EIA",
-        "cop": 269932.97,
+        "cop": 300874.73,
         "unit": "COP/barril",
         "trm": 3472.7,
         "trmDate": "2026-12-23"
@@ -1059,7 +1059,7 @@
     "source": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
     "trmSource": "https://www.datos.gov.co/resource/32sa-8pi3.json",
     "note": "Precios spot de referencia EIA, consultados en FRED o EIA, convertidos con TRM. No son cotizaciones de venta local ni datos en tiempo real.",
-    "lastSuccessAt": "2026-12-23T17:21:47.874861+00:00",
+    "lastSuccessAt": "2026-12-23T22:59:48.587681+00:00",
     "status": "ok"
   }
 }
