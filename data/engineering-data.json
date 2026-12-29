@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:04:12.697647+00:00",
+  "generatedAt": "2026-12-29T18:52:05.185620+00:00",
   "xm": {
     "available": true,
     "indicators": [
@@ -147,7 +147,7 @@
         "id": "AporEner",
         "name": "Aportes  Energía por Sistema",
         "unit": "kWh",
-        "value": 10385368.2,
+        "value": 81037457.4,
         "date": "2026-12-28",
         "period": "Diario",
         "entity": "Sistema",
@@ -157,7 +157,7 @@
         "id": "VoluUtilDiarEner",
         "name": "Volumen Útil diario Energía por Sistema",
         "unit": "kWh",
-        "value": 699818100.0,
+        "value": 12259702300.0,
         "date": "2026-12-28",
         "period": "Diario",
         "entity": "Sistema",
@@ -217,7 +217,7 @@
         "id": "VolTurbMasa",
         "name": "Volumen Turbinado por Sistema",
         "unit": "m3",
-        "value": 36268760.0,
+        "value": 217993300.0,
         "date": "2026-12-28",
         "period": "Diario",
         "entity": "Sistema",
@@ -227,7 +227,7 @@
         "id": "PorcVoluUtilDiar",
         "name": "Volumen Útil  diario % por Sistema",
         "unit": "%",
-        "value": 0.04041,
+        "value": 0.70787,
         "date": "2026-12-28",
         "period": "Diario",
         "entity": "Sistema",
@@ -237,7 +237,7 @@
         "id": "PorcApor",
         "name": "Aportes % por Sistema",
         "unit": "%",
-        "value": 0.05244,
+        "value": 0.4092,
         "date": "2026-12-28",
         "period": "Diario",
         "entity": "Sistema",
@@ -995,12 +995,40 @@
       }
     ],
     "matrix": {
-      "available": false,
-      "diagnosis": "ValueError"
+      "available": true,
+      "date": "2026-12-26",
+      "period": "23:00–24:00 (Colombia)",
+      "totalKWh": 9713274.260000004,
+      "resourceCount": 162,
+      "shares": [
+        {
+          "name": "Hidráulica",
+          "value": 57.11582460763339,
+          "unit": "%"
+        },
+        {
+          "name": "Térmica",
+          "value": 41.53189843112697,
+          "unit": "%"
+        },
+        {
+          "name": "Eólica",
+          "value": 0.20386029952375703,
+          "unit": "%"
+        },
+        {
+          "name": "Biomasa",
+          "value": 1.1484166617158813,
+          "unit": "%"
+        }
+      ],
+      "scope": "Participación en la generación eléctrica reportada por recursos del SIN para una misma hora; no incluye la matriz energética de transporte o combustibles.",
+      "systemKWh": 9713274.26,
+      "coverageNote": "Participación calculada sobre los recursos reportados."
     },
     "scope": "Indicadores técnicos agregados del Sistema disponibles en la API pública; no incluye todo el histórico ni todas las desagregaciones.",
     "source": "https://sinergox.xm.com.co/",
-    "lastSuccessAt": "2026-12-29T11:04:12.697647+00:00",
+    "lastSuccessAt": "2026-12-29T18:52:05.185620+00:00",
     "status": "ok"
   },
   "oil": {
@@ -1031,7 +1059,7 @@
     "source": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
     "trmSource": "https://www.datos.gov.co/resource/32sa-8pi3.json",
     "note": "Precios spot de referencia EIA, consultados en FRED o EIA, convertidos con TRM. No son cotizaciones de venta local ni datos en tiempo real.",
-    "lastSuccessAt": "2026-12-29T11:04:12.697647+00:00",
+    "lastSuccessAt": "2026-12-29T18:52:05.185620+00:00",
     "status": "ok"
   }
 }
